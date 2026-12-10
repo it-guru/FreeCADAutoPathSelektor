@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>AutoPathSelector</name>
+  <description>Select connected coplanar sketch edges in 3D view for PartDesign workflows.</description>
+  <version>1.0.0</version>
+  <maintainer email="it@guru.de">Hartmut Vogler</maintainer>
+  <license>LGPL-2.1-or-later</license>
+  <workbenches>
+    <workbench>
+      <name>PartDesign</name>
+    </workbench>
+  </workbenches>
+  <content>
+    <macro>
+      <name>AutoPathSelektor3Dview.FCMacro</name>
+    </macro>
+  </content>
+</package>
+
